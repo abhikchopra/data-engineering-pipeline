@@ -1,0 +1,20 @@
+# Python
+.venv/
+airflow_venv/
+__pycache__/
+*.pyc
+
+# Airflow
+airflow.db
+logs/
+airflow-webserver.pid
+
+# Mac
+.DS_Store
+
+# GCP Credentials
+*.json
+
+# IDE
+.vscode/
+.idea/
